@@ -1,0 +1,10 @@
+Escriba un programa que muestre la fecha correspondiente al día anterior a la fecha ingresada por el usuario.
+
+Escriba un programa que muestre los N primeros números primos.
+
+Escriba un programa que muestre los N primeros elementos de la serie de Fibonacci.
+
+Escriba un programa que lea un número entero de 2 cifras (0 – 99) y muestre su equivalente en letras. Por ejemplo, si el usuario ingresa 12, el programa debe mostrar como salida la cadena “DOCE”.
+
+Escriba un programa que lea N números enteros a través del teclado y determine su promedio. El programa terminará de leer datos del teclado, cuando el usuario ingrese un valor especial, por ejemplo -1.
+
